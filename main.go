@@ -16,7 +16,14 @@ func main() {
 		"Ryan",
 		"Muftin",
 	}
-	result := search.SearcName(listName, "Dimas")
-	fmt.Println(search.SearcName(listName, "Anto"))
-	fmt.Println(result)
+	var inputSearch string
+	fmt.Print("---------------------\n\nSearch Name : ")
+	fmt.Scanf("%s", &inputSearch)
+	found := search.SearchName(listName, inputSearch)
+	if len(found) > 0 {
+		fmt.Println("\nBerhasil menemukan : ", found)
+	} else {
+		fmt.Println("\nTidak ditemukan : ", found)
+	}
+	fmt.Printf("\n\n----------------------\n\n")
 }
