@@ -2,17 +2,8 @@ package main
 
 import (
 	"fmt"
+	"search/search"
 )
-
-func searcName(listName []string, search string) []string {
-	result := []string{}
-	for i := range listName {
-		if listName[i] == search {
-			result = append(result, listName[i])
-		}
-	}
-	return result
-}
 
 func main() {
 	listName := []string{
@@ -25,6 +16,6 @@ func main() {
 		"Ryan",
 		"Muftin",
 	}
-	search := searcName(listName, "anto")
-	fmt.Println(search)
+	result := search.SearcName(listName, "Dimas")
+	fmt.Println(result)
 }
